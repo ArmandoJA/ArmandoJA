@@ -12,6 +12,35 @@ I am originally from Cuba, but I moved to the United States back in 2015. In add
 
 I am also part of FIU's Honors College and partook in Study Abraod Japan in the summer of 2025. I am in INIT and currently a member of the Embedded Systems INIT Build team.
 ## Experience
+### Cybersecurity 101 Program - CodePath
+
+Jan 2025 - May 2025
+
+•	Gained hands-on cybersecurity experience through 10 weekly labs, by applying SSH key generation, authentication, penetration testing, and threat analysis using tools such as CyberChef, John the Ripper, and MSF Venom.
+
+•	Developed practical skills in secure Linux environments, by running all labs and exercises through an Ubuntu virtual machine connected to CodePath servers.
+
+•	Documented findings and lab results systematically, by maintaining clear notes and summaries for each exercise to track learning progress.
+
+### Web Dev 101 Program - CodePath
+
+Sep 2024 - Nov 2024
+
+•	Built a functional one-page website project, by applying HTML, CSS, and JavaScript concepts including layout, styling, and DOM interactions.
+
+•	Reinforced foundational web development skills, by completing 10 weekly practice assignments that focused on interactive elements such as buttons and pop-ups.
+
+•	Collaborated with peers, by participating in group discussions to share feedback, troubleshoot issues, and improve project design ideas.
+
+### Software Tester Intern - Avatar Buddy LLC
+
+Jul 2022 - Aug 2022
+
+•	Supported daily software testing activities, by executing test cases, identifying bugs, and submitting 5 detailed reports over the 5-week internship, ensuring the software met functional requirements.
+
+•	Collaborated closely with developers, by clarifying system requirements, discussing potential issues, and proposing improvements to help enhance overall software quality and reliability.
+
+•	Contributed to team knowledge and best practices, by participating in training sessions, sharing insights on effective testing techniques, and documenting lessons learned for future reference.
 
 
 
